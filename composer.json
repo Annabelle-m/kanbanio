@@ -1,0 +1,18 @@
+{
+    "name": "annabelle/kanbanio",
+    "autoload": {
+        "psr-4": {
+            "Annabelle\\Kanbanio\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Annabelle Megy",
+            "email": "annabelle.megy@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
